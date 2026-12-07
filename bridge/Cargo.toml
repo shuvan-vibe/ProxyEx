@@ -1,0 +1,17 @@
+[package]
+name = "proxyex-bridge"
+version = "1.0.0"
+edition = "2021"
+description = "Lightweight Chrome Native Messaging local proxy relay & prober for ProxyEx (supports RFC 1929 SOCKS5 auth)"
+
+[dependencies]
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

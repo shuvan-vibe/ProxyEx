@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.tools/
+design-system/
+bridge/target/
+*.log
+.DS_Store
